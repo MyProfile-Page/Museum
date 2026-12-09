@@ -340,6 +340,20 @@ input[type=submit]:hover {
     margin-top: 0;
   }
 }
+
+.productname {
+    font-size: 1rem;
+}
+
+.firefox .productname {
+    font-size: 0.92rem;
+}
+
+.chrome .productname,
+.edge .productname,
+.opera .productname {
+    font-size: 1rem;
+}
 		
 /* ==========================================
    DESKTOP OPTIMIZATIONS (Screens wider than 768px)
@@ -828,7 +842,7 @@ input[type=submit]:hover {
 	  left: 4%;
 	  width: 92%;
 	   color: #57afdb;
-	   font-size: 1rem;
+	/*   font-size: 1rem;  */
 	   border: 0px solid red;
       }	 
 	  
@@ -997,7 +1011,7 @@ input[type=submit]:hover {
 		  <div class="gap2vh"></div>
 		  <label class="ul-cls" style="color:white; font-size: 1rem; left: 5%; text-decoration: underline;  border: 0px solid red; width: 96%;">Product Details</label>
 		  <div class="gap1vh"></div>
-<ul class="ul-cls">
+<ul class="ul-cls productname">
   <li><pre>Name:      Laptop Uniwell R300</pre></li>
   <li><pre>Desc:      500 Hertz CPU, 64 GB Ram, 14 Inch</pre></li>
   <li><pre>Category:  Electrical Items</pre></li>
@@ -1186,6 +1200,22 @@ else if (ua.includes("Safari/")) {
 	document.getElementById("flower-rev").style.display="none";
 }
 console.log(browserInfo); 
+
+var ua = navigator.userAgent;
+
+if (ua.indexOf("Firefox") > -1)
+    document.documentElement.classList.add("firefox");
+
+else if (ua.indexOf("EdgA") > -1 || ua.indexOf("Edg") > -1)
+    document.documentElement.classList.add("edge");
+
+else if (ua.indexOf("Chrome") > -1)
+    document.documentElement.classList.add("chrome");
+
+else if (ua.indexOf("OPR") > -1 || ua.indexOf("Opera") > -1)
+    document.documentElement.classList.add("opera");
+
+
 });  
    
 </script>
