@@ -348,15 +348,18 @@ input[type=submit]:hover {
 @media (min-width: 769px) {
 
  .productname {
-    font-size: 1rem;
+    font-size: 0.9rem;
 }
 .firefox .productname {
-    font-size: 0.92rem;
+    font-size: 0.9rem;
+}
+.safari .productname {
+    font-size: 0.9rem;
 }
 .chrome .productname,
 .edge .productname,
 .opera .productname {
-    font-size: 1rem;
+    font-size: 0.9rem;
 }		
 
   /* Restrict the width on ultra-wide desktop monitors so vertical photos don't stretch */
@@ -543,7 +546,7 @@ input[type=submit]:hover {
 	  left: 30%;
 	  width: 70%;
 	  color: white;
-	  font-size: .7rem;
+	/*  font-size: .7rem; */
       }	
      
       .ul-cls-rvw {
@@ -658,15 +661,18 @@ input[type=submit]:hover {
 @media (max-width: 769px) {
 
 .productname {
-    font-size: 1rem;
+    font-size: 1.2rem;
 }
 .firefox .productname {
-    font-size: 0.92rem;
+    font-size: 0.9rem;
+}
+.safari .productname {
+    font-size: 0.9rem;
 }
 .chrome .productname,
 .edge .productname,
 .opera .productname {
-    font-size: 1rem;
+    font-size: 1.2rem;
 }		
 
 .bottom-div {position: absolute; top: 96dvh; color: white; 
@@ -1014,7 +1020,7 @@ input[type=submit]:hover {
 	 <div class="container-flex">
 		 
 	   
-	   <div class="w1-txt-1">Qroduct</div>
+	   <div class="w1-txt-1">Rroduct</div>
        <div class="gap2vh"></div>	   
 	   
        <img class="w1a-img1" src="330px-Laptop_(Pixi)-new1.png" alt="Description">
@@ -1107,10 +1113,7 @@ input[type=submit]:hover {
   <script>
   
       
-  document.addEventListener('contextmenu', function(event) {
-event.preventDefault();
-alert('Right-click is disabled!');
-});
+  
  
    // Programmatic jumping without sliding
    const scroller = document.getElementById('main-scroller');
@@ -1191,9 +1194,11 @@ const ua = navigator.userAgent;
 let browserInfo = "Other browser";
 if (ua.includes("Edg/") || ua.includes("EdgiOS")) {
     browserInfo = "Edge";
+	document.documentElement.classList.add("edge");
 }
 else if (ua.includes("Firefox/") || ua.includes("FxiOS")) {
     browserInfo = "Firefox";
+	document.documentElement.classList.add("firefox");
 	document.getElementById("flower-edu").style.display="none";
     document.getElementById("flower-exp").style.display="none";
     document.getElementById("flower-skl").style.display="none";
@@ -1202,30 +1207,21 @@ else if (ua.includes("Firefox/") || ua.includes("FxiOS")) {
 }
 else if (ua.includes("Chrome/") || ua.includes("CriOS")) {
     browserInfo = "Chrome";
+	document.documentElement.classList.add("chrome");
 }
 else if (ua.includes("Safari/")) {
-    browserInfo = "Safari";
+    browserInfo = "safari";
+	document.documentElement.classList.add("Safari");
 	document.getElementById("flower-edu").style.display="none";
     document.getElementById("flower-exp").style.display="none";
     document.getElementById("flower-skl").style.display="none";
     document.getElementById("flower-con").style.display="none";
 	document.getElementById("flower-rev").style.display="none";
+	
 }
 console.log(browserInfo); 
 
-var ua = navigator.userAgent;
 
-if (ua.indexOf("Firefox") > -1)
-    document.documentElement.classList.add("firefox");
-
-else if (ua.indexOf("EdgA") > -1 || ua.indexOf("Edg") > -1)
-    document.documentElement.classList.add("edge");
-
-else if (ua.indexOf("Chrome") > -1)
-    document.documentElement.classList.add("chrome");
-
-else if (ua.indexOf("OPR") > -1 || ua.indexOf("Opera") > -1)
-    document.documentElement.classList.add("opera");
 
 
 });  
