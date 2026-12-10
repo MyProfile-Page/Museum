@@ -1115,7 +1115,7 @@ input[type=submit]:hover {
     
 	 <div class="container-flex">	 
 	   
-	   <div class="w1-txt-1" style="color: #ffffcc;" >Product</div>
+	   <div class="w1-txt-1" style="color: #ffffcc;" >LaptopZ657x</div>
        <div class="gap3vh"></div>
 
 <div class="container-flex-row" style= "width: 88.0%"> 
@@ -1242,7 +1242,7 @@ input[type=submit]:hover {
 
 </div>
 <div class="gap2vh"></div>
-<div class="smoothBlink">Digital Card of a Sample Product</div>
+<div class="smoothBlink">A Sample ProductSnap </div>
 
    
 	   </div>
@@ -1258,9 +1258,11 @@ input[type=submit]:hover {
   
   <script>
   
-      
+    document.addEventListener('contextmenu', function(event) {
+event.preventDefault();
+alert('Right-click is disabled!');
+});  
   
- 
    // Programmatic jumping without sliding
    const scroller = document.getElementById('main-scroller');
     const dotButtons = document.querySelectorAll('.dot-button');
