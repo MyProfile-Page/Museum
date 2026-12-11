@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
   <title>Professional Portfolio Card</title>
   <style>
   
@@ -79,8 +82,7 @@ html.firefox {
  border: 0.0vw solid red;
 }
 
-.top-div {position: absolute; top: 3dvh; color: white; 
- }
+
 
 /* Caption overlay text */
 .caption {
@@ -203,17 +205,8 @@ text-decoration: underline;
             margin: 0 auto;	
             border: 0px solid red;			
 	        }
-
-
-
 		
-	.top-position {
-     top: 3vh;
-     }
-	 .bottom-position {
-     top: 95vh;
-     }
-	 
+	
 
 .call-btn {
  
@@ -430,21 +423,9 @@ input[type=submit]:hover {
     background-color: #1a1a1a; /* Slight contrast difference for the desktop background framing */
   }  
   
-  .bottom-div {position: absolute; top: 96dvh; color: white; 
- }
   
-  .w1-img1 {
-   max-width: 100%;
-   max-height: 32vh;  
-              /* Leaves room for padding and captions */
-  object-fit: contain;
-            /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-  transition: transform 0.3s ease;
- /* top: 15%;  */
-  border: 0px solid red;      
-  }
+  
+ 
   
    .w1a-img1 {
   max-width: 75%;
@@ -456,73 +437,7 @@ input[type=submit]:hover {
   border: 0px solid red;     
   }
   
-   .w1d-img1 {
-  max-width: 75%;
-  max-height: 40vh;              /* Leaves room for padding and captions */
-  object-fit: contain;           /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-  transition: transform 0.3s ease;
-  border: 0px solid red;     
-  }
-  .w1-img2 {
-   max-width: 5%;
-   max-height: 3vh;  
-              /* Leaves room for padding and captions */
-  object-fit: contain;
-            /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-  transition: transform 0.3s ease;
- /* top: 15%;  */
-  border: 0px solid red;    
-  }
-  
-   .w2-img1 {
-  max-width: 100%;
-  max-height: 13vh;              /* Leaves room for padding and captions */
-  object-fit: contain;           /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-  transition: transform 0.3s ease;
- /* top: 15%;  */
-  border: 0px solid red;
-     
-  }
-   .w3-img1 {
-  max-width: 100%;
-  max-height: 30vh;              /* Leaves room for padding and captions */
-  object-fit: contain;           /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-  transition: transform 0.3s ease;
- /* top: 15%;  */
-  border: 0px solid red;
-  
-     
-  }
-   .w4-img1 {
-  max-width: 100%;
-  max-height: 30vh;              /* Leaves room for padding and captions */
-  object-fit: contain;           /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-  transition: transform 0.3s ease;
-  border: 0px solid red;     
-  }
-    .w5-img1 {
-  max-width: 100%;
-  max-height: 50vh;              /* Leaves room for padding and captions */
-  object-fit: contain;           /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-  transition: transform 0.3s ease;
-  border: 0px solid red;     
-  }
- 
-  /* Individual Image Texts */
-        
-
+   
         .common-attr-lnk {
 		    font-size: clamp(0.4rem, 0.9vw, 1.0rem);           
             font-weight: 700;
@@ -535,41 +450,14 @@ input[type=submit]:hover {
 			padding: 0.2vw;			
         }
 		
-      .w1-txt-0 {  
-            font-size: clamp(1.3rem, 2.ovw, 2.1rem);	  
-			text-decoration: underline;
-        }
+      
 	  .w1-txt-1 {  
             font-size: 1.2rem;	  
 		    text-decoration: underline;
 			color: white;			
         }
 	        
-     .w1-txt-2 {  
-             font-size: .7rem;	 
-			width: 82%;
-			text-align: left;
-            color: white;
-            margin: 0 auto;	
-            font-family: arial; 			
-        }
-			
-			.w2-txt-1 {  
-           font-size: 1.2rem;
-	    	text-decoration: underline;
-			color: white;
-        }
-     .w2-txt-2 { 
-             font-size: .7rem;	 
-			color: white;
-			width: 100%;
-        }
-		
-		.w3-txt-1 {  
-             font-size: 1.2rem;			
-			text-decoration: underline;
-			color: white;
-        }
+    
      .w3-txt-2 { 
             /* font-size: .6rem;   */		
 			border: 0.5px solid green;
@@ -579,28 +467,7 @@ input[type=submit]:hover {
 			font-weight: 200;
         }
 		
-		.w4-txt-1 {  
-             font-size: 1.2rem;	  
-			color: white;
-			text-decoration: underline;
-        }
-     .w4-txt-2 { 
-             font-size: .7rem;	 
-			color: white;
-			width: 75%;
-			border: 0.0px solid green;
-			text-align: left;
-        }
-		.ar-txt-1 {  
-             font-size: 1.4rem;	  
-			color: white;
-			text-decoration: underline;
-        }
-		.ar-txt-2 {  
-             font-size: 1.2rem;	  
-			color: #57afdb;
-			text-decoration: underline;
-        }
+	
 	
 		.ul-cls {
       text-align: left;
@@ -620,22 +487,7 @@ input[type=submit]:hover {
 	   .ul-cls-rvw li {
        font-weight: normal; 	 
       }	
-      .edu-txt {
-      text-align: left;
-	  left: 30%;
-	  width: 70%;
-	  color: white;
-	  font-size: 1rem;
-	  text-decoration: underline;
-      }	
-      .exp-txt {
-      text-align: left;
-	  left: 30%;
-	  width: 70%;
-	  color: white;
-	  font-size: 1rem;
-	  text-decoration: underline;
-      }		  
+      
       .only-for-mobiles-flower {
       display: none;     
      }	
@@ -693,28 +545,6 @@ input[type=submit]:hover {
     }
      
     
-
-   
-  
- 
-
-        .w2-img2 {
-            margin-right: 0vw;			
-			height: 25vh;
-			border-radius: 8px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-        }
-		.w3-img2 {
-            margin-right: 0vw;			
-			height: 25vh;
-			border-radius: 8px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-        }
-		
-		.adj-height { 
-		 min-height: 1dvh;
-		 font-size: clamp(0.5rem, 0.7vw, 0.8rem);
-		 }
   	 
 }
 
@@ -805,17 +635,6 @@ input[type=submit]:hover {
 }								
 	
 
-.bottom-div {position: absolute; top: 96dvh; color: white; 
- }
-
-/* 3. The Image Component */
-.w1-img1 {
-  max-width: 75%;
-  max-height: 40vh;              /* Leaves room for padding and captions */
-  object-fit: contain;           /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); 
- } 
 .w1a-img1 {
   max-width: 75%;
   max-height: 40vh;              /* Leaves room for padding and captions */
@@ -824,61 +643,6 @@ input[type=submit]:hover {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); 
  
 }
-.w1d-img1 {
-  max-width: 75%;
-  max-height: 40vh;              /* Leaves room for padding and captions */
-  object-fit: contain;           /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); 
-  border: 1px solid white;
-}
-  
-.w1-img2 {
-   max-width: 1%;
-   max-height: 0.10vh;   
-              /* Leaves room for padding and captions */
-  object-fit: contain;
-            /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-  transition: transform 0.3s ease;
- /* top: 15%;  */
-  border: 0px solid red;    
-  }  
-  
-}
-.w2-img1 {
-  max-width: 100%;
-  max-height: 13vh;              /* Leaves room for padding and captions */
-  object-fit: contain;           /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); 
-}
-.w3-img1 {
-  max-width: 75%;
-  max-height: 40vh;              /* Leaves room for padding and captions */
-  object-fit: contain;           /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); 
-}
-.w4-img1 {
-  max-width: 75%;
-  max-height: 40vh;              /* Leaves room for padding and captions */
-  object-fit: contain;           /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); 
-}
-.w5-img1 {
-  max-width: 75%;
-  max-height: 40vh;              /* Leaves room for padding and captions */
-  object-fit: contain;           /* Keeps the photo aspect ratio intact without cropping */
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); 
-  
-}
-
-
-
 
 /* .image-wrapper top-percent-changed {  */
 /* top: 5%;    */
@@ -908,34 +672,7 @@ input[type=submit]:hover {
 			text-decoration: underline;
         }
 		
-     .w1-txt-2 { 
-            font-size: 1rem;  	 
-			width: 95%;
-			text-align: left;
-			padding-left: 2vw;
-			padding-right: 2vw;
-			color: #57afdb;
-			margin: 0 auto;
-			font-family: arial; 
-        }
-	
-		
-		.w2-txt-1 {  
-            font-size: 1.75rem;  	  
-			color: white;
-			text-decoration: underline;
-        }
-     .w2-txt-2 { 
-            font-size: 1rem;  
-			width: 100%;
-        }
-		
-	 .w3-txt-1 {  
-            font-size: 1.75rem;  	  
-			color: white;
-			text-decoration: underline;
-			padding: 12px;
-        }
+  
      .w3-txt-2 { 
           /*  font-size: 1rem;  */  
 			border: 0.0px solid green;
@@ -944,48 +681,7 @@ input[type=submit]:hover {
 			font-weight: 500;
         }
 		
-		.w4-txt-1 {  
-             font-size: 1.75rem;    
-			 color: white;
-			text-decoration: underline;
-        }
-     .w4-txt-2 { 
-             font-size: 1rem;   
-			width: 85%;
-			border: 0.0px solid green;
-			text-align: center;
-			padding-left: 2vw;
-			padding-right: 2vw;
-			text-align: left;
-        } 
-		.ar-txt-1 {  
-             font-size: 1.2rem;    
-			 color: white;
-			text-decoration: underline;
-        }
-		.ar-txt-2 {  
-             font-size: 1.2rem;    
-			 color: #57afdb;
-			text-decoration: underline;
-        }
 		
-		.edu-txt {
-	  font-size: 1.75rem;
-      text-align: left;
-	  left: 30%;
-	  width: 75%;
-	  color: white;	  
-	  text-decoration: underline;
-      }	
-      .exp-txt {
-	  font-size: 1.75rem;
-      text-align: left;
-	  left: 30%;
-	  width: 75%;
-	  color: white;
-	  text-decoration: underline;
-      }		  
-	
      .ul-cls {
       text-align: left;
 	  left: 4%;
@@ -1005,20 +701,7 @@ input[type=submit]:hover {
 	   .ul-cls-rvw li {
        font-weight: normal; 	 
       }	
-       .edu-txt {
-      text-align: left;
-	  left: 15%;
-	  width: 85%;
-	  color: white;
-	  font-size: 1.2rem;
-      }	
-      .exp-txt {
-      text-align: left;
-	  left: 15%;
-	  width: 85%;
-	  color: white;
-	  font-size: 1.2rem;
-      }		  	  
+         
      .only-for-mobiles-flower {
       display: none;
       
@@ -1108,33 +791,9 @@ input[type=submit]:hover {
  
     
 
-   br.responsive {
-  display: inline; // Show BR tag for narrow screens
-}
+  
 
  
-  
- 
- 
-        .w2-img2 {
-            margin-right: 0vw;
-			height: 12vh;
-			width: 30vw;
-            border-radius: 8px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);			
-        }
-		 .w3-img2 {
-            margin-right: 0vw;
-			height: 25vh;
-			width: 60vw;
-            border-radius: 8px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); 			
-        }
-		
-		.adj-height { 
-		 height: 1.0vh;
-		 font-size: clamp(0.5rem, 0.7vw, 0.8rem);
-		 }
  
 }
   </style>
@@ -1149,13 +808,46 @@ input[type=submit]:hover {
 	  <!-- Image Wrapper 1B -->
     <div class="image-wrapper">	 
     
-	 <div class="container-flex">	 
+	 <div class="container-flex">	
+
+   
+
+
+	 
 	   
 	   <div class="w1-txt-1" style="color: #ffffcc;" >LaptopZ657x</div>
        <div class="gap3vh"></div>
 
 <div class="container-flex-row-top" > 
-<img class="w1a-img1" src="330px-Laptop_(Pixi)-new2.png" alt="Description">
+ <div id="productCarousel" class="carousel slide" style="border: 1px solid red">
+    <div class="carousel-inner" style="border: 1px solid green">
+        <div class="carousel-item active" style="border: 1px solid yellow">
+            <img src="330px-Laptop_(Pixi)-new2.png" class="d-block w-100" alt="">
+        </div>
+        <div class="carousel-item">
+            <img src="330px-Laptop_(Pixi)-new2.png" class="d-block w-100" alt="">
+        </div>
+        <div class="carousel-item">
+            <img src="330px-Laptop_(Pixi)-new2.png" class="d-block w-100" alt="">
+        </div>
+    </div>
+	
+    <button class="carousel-control-prev"
+	        style="border: 1px solid red"
+            type="button"
+            data-bs-target="#productCarousel"
+            data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next"
+	style="border: 1px solid green"
+            type="button"
+            data-bs-target="#productCarousel"
+            data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+   </div>
+
 <p>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</p>
 
 <ul class="ul-cls-rvw ulfont" style= "border: 0px solid green; color: white; ">  
@@ -1290,7 +982,7 @@ input[type=submit]:hover {
   
    </div>
   
-  <script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">>
   
   
     
@@ -1379,11 +1071,7 @@ if (ua.includes("Edg/") || ua.includes("EdgiOS")) {
 else if (ua.includes("Firefox/") || ua.includes("FxiOS")) {
     browserInfo = "Firefox";
 	document.documentElement.classList.add("firefox");
-	document.getElementById("flower-edu").style.display="none";
-    document.getElementById("flower-exp").style.display="none";
-    document.getElementById("flower-skl").style.display="none";
-    document.getElementById("flower-rev").style.display="none";
-	document.getElementById("flower-con").style.display="none";
+	
 }
 else if (ua.includes("Chrome/") || ua.includes("CriOS")) {
     browserInfo = "Chrome";
@@ -1392,11 +1080,7 @@ else if (ua.includes("Chrome/") || ua.includes("CriOS")) {
 else if (ua.includes("Safari/")) {
     browserInfo = "safari";
 	document.documentElement.classList.add("Safari");
-	document.getElementById("flower-edu").style.display="none";
-    document.getElementById("flower-exp").style.display="none";
-    document.getElementById("flower-skl").style.display="none";
-    document.getElementById("flower-con").style.display="none";
-	document.getElementById("flower-rev").style.display="none";
+	
 	
 }
 console.log(browserInfo); 
