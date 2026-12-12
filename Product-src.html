@@ -576,6 +576,29 @@ input[type=submit]:hover {
    ========================================== */
 @media (max-width: 769px) {
 
+.scroll-container-gal {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  scroll-snap-type: Y mandatory;
+  gap: 0px;
+  padding: 0px;
+  height: 25dvh;
+  border: 1px solid red;
+  width: 63%;
+}
+.scroll-card {
+  flex: 0 0 100%; /* Shows 80% of the card, hinting that more content exists */
+  scroll-snap-align: start;
+  border: 1px solid green;
+}
+.scroll-card img {
+  width: 100%;
+  border-radius: 2px;
+  border: 1px solid yellow;
+}
+
+
 .container-flex-row-top {
             border: 0px solid white;
             display: flex;
