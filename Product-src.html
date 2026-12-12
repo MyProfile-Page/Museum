@@ -31,6 +31,7 @@ html.firefox {
   background-color: black;
   margin: 0;
   line-height: 1.2;
+  background-color: white;
 }
 
 * {
@@ -77,6 +78,7 @@ html.firefox {
  /* padding: 15px;  */  
   position: relative;
  border: 0.0vw solid red;
+ 
 }
 
 
@@ -200,7 +202,8 @@ text-decoration: underline;
 	   /*	top: 2dvh;            */	
             width: 98%;
             margin: 0 auto;	
-            border: 0px solid red;			
+            border: 0px solid red;
+            			
 	        }
 		
 	
@@ -330,6 +333,29 @@ input[type=submit]:hover {
    DESKTOP OPTIMIZATIONS (Screens wider than 768px)
    ========================================== */
 @media (min-width: 769px) {
+
+
+.scroll-container-gal {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  scroll-snap-type: Y mandatory;
+  gap: 0px;
+  padding: 0px;
+  height: 25dvh;
+  border: 1px solid red;
+  width: 63%;
+}
+.scroll-card {
+  flex: 0 0 100%; /* Shows 80% of the card, hinting that more content exists */
+  scroll-snap-align: start;
+  border: 1px solid green;
+}
+.scroll-card img {
+  width: 100%;
+  border-radius: 2px;
+  border: 1px solid yellow;
+}
 
 .container-flex-row-top {
             border: 0px solid white;
@@ -804,13 +830,19 @@ input[type=submit]:hover {
     <div class="image-wrapper">	 
     
 	 <div class="container-flex">	 
+	 
+	 
 	   
 	   <div class="w1-txt-1" style="color: #ffffcc;" >LaptopZ657x</div>
        <div class="gap3vh"></div>
 <div style="background-color: #1f1f14; border: 0px solid yellow; width: 100%;">	
 <div class="container-flex-row-top" style=" border: 0px solid yellow; " > 
 
-<img class="w1a-img1" src="330px-Laptop_(Pixi)-new2.png" alt="Description" >
+<div class="scroll-container-gal">
+  <div class="scroll-card"><img src="330px-Laptop_(Pixi)-new2.png" alt="Item 1"></div>
+  <div class="scroll-card"><img src="330px-Laptop_(Pixi)-new2.png" alt="Item 2"></div>
+  <div class="scroll-card"><img src="330px-Laptop_(Pixi)-new2.png" alt="Item 3"></div>
+</div>
 <p>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</p>
 
 <ul class="ul-cls-rvw ulfont" style= "border: 0px solid green; color: white; ">  
