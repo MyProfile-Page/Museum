@@ -856,58 +856,9 @@ input[type=submit]:hover {
  
   <!-- The main scrolling timeline -->
   <div class="scroll-container"> 
-  
-    <!-- Image Wrapper 1 -->
-    <div id="Wrapper-Intoduction" class="image-wrapper">	 
-    
-	 <div class="container-flex">	 
-	 
-	 
-	   
-
-
-<div style="background-color: #1f1f14; border: 0px solid yellow;">
-          <div class="gap6vh"></div>	
-		  <div class="ul-cls headerfont" style="color: #ffffcc; text-decoration: underline;  border: 1px solid red; margin: 0 auto; width: 30%; ">About ProductSnap</div>
-		  <div class="gap8vh"></div>
-		  
-<div class="w1-txt-2" style="color: white; font-size: 1.0rem; font-weight: 650; padding-left: 1vw;">Welcome to the ProductSnap Demo
-</div>	
-<div class="gap2vh"></div>
-<div class="w1-txt-2" style="color: white; font-size: 1.0rem; font-weight: 600; padding-left: 2vw;">
-Give your product a professional digital identity.
-</div>	
-<div class="gap3vh"></div>
-<div class="w1-txt-2" style="color: white; font-size: 1.0rem; padding-left: 2vw;">
-ProductSnap transforms product information into a modern, easy-to-share web card that combines product images, important features, pricing details, and supplier information on a single attractive page.
-</div>	
-<div class="gap3vh"></div>
-<div class="w1-txt-2" style="color: white; font-size: 1.0rem; padding-left: 2vw;">
-This demo shows how your own product can be presented to customers, retailers, distributors, and business partners in a clear and engaging format that works beautifully on both smartphones and desktop devices.
-</div>	
-<div class="gap3vh"></div>
-<div class="w1-txt-2" style="color: white; font-size: 1.0rem; padding-left: 2vw;">
-Interested in creating a ProductSnap for your product? Contact us using any of the options provided in this demo, and we'll tailor the page to match your product and brand.
-</div>
-<div class="gap4vh"></div>
-
-
-
-<div class="w1-txt-2" style="color: white; font-size: 1.0rem; font-weight: 600; padding-left: 2vw;">
-
-<a href="#" onclick="continue-sample();">Continue to see the sample ProductSnap</a>
-</div>		
-  	  	  	  	  
-</div>
-
-
-</div>
-   
-  </div>	   
-	   
         
-	  <!-- Image Wrapper 2 -->
-    <div id="Wrapper-Demo" class="image-wrapper">	 
+	  <!-- Image Wrapper 1 -->
+    <div class="image-wrapper">	 
     
 	 <div class="container-flex">	 
 	 
@@ -994,7 +945,7 @@ Interested in creating a ProductSnap for your product? Contact us using any of t
  	  
  <div style="background-color: #1f1f14; border: 0px solid yellow;">	
 <div class="gap1vh"></div> 
-<div class="ul-cls headerfont" style="color: #ffffcc; text-decoration: underline;  border: 0px solid red; ">Manufacturer Details</div>
+<div class="ul-cls headerfont" style="color: #ffffcc; text-decoration: underline;  border: 0px solid red; ">Supplier/Distributor Details</div>
 <div class="gap2vh"></div>
 
 <table class="custom-table">
@@ -1061,7 +1012,6 @@ Interested in creating a ProductSnap for your product? Contact us using any of t
    
 	   </div>
 	   
-	
 
 	
   
@@ -1069,12 +1019,9 @@ Interested in creating a ProductSnap for your product? Contact us using any of t
   
   <script>
   
-  function continue-sample () {
-       document.getElementById("Wrapper-Intoduction").style.display="none";
-	   document.getElementById("Wrapper-Demo").style.display="block";       
-    }
+  
     
- 
+  
    // Programmatic jumping without sliding
    const scroller = document.getElementById('main-scroller');
     const dotButtons = document.querySelectorAll('.dot-button');
