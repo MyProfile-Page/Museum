@@ -858,7 +858,7 @@ input[type=submit]:hover {
   <div class="scroll-container"> 
   
     <!-- Image Wrapper 1 -->
-    <div class="image-wrapper">	 
+    <div id="Wrapper-Intoduction" class="image-wrapper">	 
     
 	 <div class="container-flex">	 
 	 
@@ -907,7 +907,7 @@ Interested in creating a ProductSnap for your product? Contact us using any of t
 	   
         
 	  <!-- Image Wrapper 2 -->
-    <div class="image-wrapper">	 
+    <div id="Wrapper-Demo" class="image-wrapper">	 
     
 	 <div class="container-flex">	 
 	 
@@ -1069,9 +1069,12 @@ Interested in creating a ProductSnap for your product? Contact us using any of t
   
   <script>
   
-  
+  function continue-sample () {
+       document.getElementById("Wrapper-Intoduction").style.display="none";
+	   document.getElementById("Wrapper-Demo").style.display="block";       
+    }
     
-  
+ 
    // Programmatic jumping without sliding
    const scroller = document.getElementById('main-scroller');
     const dotButtons = document.querySelectorAll('.dot-button');
