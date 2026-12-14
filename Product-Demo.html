@@ -423,18 +423,18 @@ input[type=submit]:hover {
 }	
 
  .txt3font {
-    font-size: 0.9rem;
+    font-size: 0.8rem;
 }
 .firefox .txt3font {
-    font-size: 0.7rem;
+    font-size: 0.9rem;
 }
 .safari .txt3font {
-    font-size: 0.7rem;
+    font-size: 0.9rem;
 }
 .chrome .txt3font,
 .edge .txt3font,
 .opera .txt3font {
-    font-size: 0.9rem;
+    font-size: 0.8rem;
 }	
 
 .headerfont {
@@ -930,35 +930,40 @@ input[type=submit]:hover {
           		  
 		  
 		  
-<div class="dm-txt-1" style="color: #ffffcc; font-size: txt1font; font-weight: 650; padding-left: 2vw; margin: 0 auto; width: 60%; padding-right: 2vw; text-decoration: underline;">Welcome to the ProductSnap Demo
+<div class="dm-txt-1 tx1font" style="color: #ffffcc; font-weight: 650; padding-left: 2vw; margin: 0 auto; width: 60%; padding-right: 2vw; text-decoration: underline;">Welcome to ProductSnap Demo
 </div>	
 	
 <div class="gap4vh"></div>
-<div class="dm-txt-2" style="color: #ffffcc; font-size: txt2font; font-weight: 600; padding-left: 2vw; padding-right: 2vw;">
+<div class="dm-txt-2 txt2font" style="color: #ffffcc; font-weight: 600; padding-left: 2vw; padding-right: 2vw; margin: 0 auto; width: 75%;;">
 Give your product a professional digital identity.
 </div>	
 <div class="gap3vh"></div>
-<div class="dm-txt-3" style="color: white; font-size: txt3font; padding-left: 2vw; padding-right: 2vw;">
+<div class="dm-txt-3 txt3font" style="color: white;  padding-left: 2vw; padding-right: 2vw;">
 ProductSnap transforms product information into a modern, easy-to-share web card that combines product images, important features, pricing details, and Manufacturer/Distributor information on a single attractive page.
 </div>	
 <div class="gap3vh"></div>
-<div class="dm-txt-3" style="color: white; font-size: txt3font; padding-left: 2vw;  padding-right: 2vw;">
+<div class="dm-txt-3 txt3font" style="color: white;  padding-left: 2vw;  padding-right: 2vw;">
 This demo shows how your own product can be presented to customers, retailers, distributors, and business partners in a clear and engaging format that works beautifully on both smartphones and desktop devices.
 </div>	
 <div class="gap3vh"></div>
-<div class="dm-txt-3" style="color: white; font-size: txt3font; padding-left: 2vw; padding-right: 2vw;">
+<div class="dm-txt-3 txt3font" style="color: white; padding-left: 2vw; padding-right: 2vw;">
 Interested in creating a ProductSnap for your product? Contact us using any of the options provided in this demo, and we'll tailor the page to match your product and brand.
 </div>
 <div class="gap4vh"></div>
-<div class="dm-txt-2" style="color: #ffffcc; font-size: txt2font; font-weight: 600; padding-left: 2vw;  width: 80%; padding-right: 2vw; ">Free for six months Trial period
+<div class="dm-txt-3 txt3font" style="color: #ffffcc; font-weight: 600; padding-left: 2vw;  width: 80%; padding-right: 2vw; ">Free for six months Trial period
 </div>
 <div class="gap4vh"></div>
 
-<div class="dm-txt-2" style="color: white; font-size: txt2font; font-weight: 600; padding-left: 2vw;">
+<div class="dm-txt-3 txt3font" style="color: white; font-weight: 600; padding-left: 2vw;">
 
-<a href="./Product-src.html" ><p style="color:#FF6467;">Continue to see the sample ProductSnap ></p></a>
+<a href="./Product-src.html" ><p style="color:#FF6467;">Tap or copy/paste the link below in the browser to see sample</p></a>
 </div>		
- <div class="gap4vh"></div> 	  	  	  	  
+ <div class="gap4vh"></div> 
+<div class="dm-txt-3 txt3font" style="color: #ffffcc; font-weight: 600; padding-left: 2vw;">
+
+https://myprofile-page.github.io/Museum/Product-Demo.html
+</div>		
+ <div class="gap4vh"></div> 
 </div>
 
 
@@ -1056,7 +1061,7 @@ Interested in creating a ProductSnap for your product? Contact us using any of t
    window.addEventListener('load', () => {  
  //  alert(navigator.userAgent);
 const ua = navigator.userAgent;
-let browserInfo = "Other browser";
+let browserInfo = "Other";
 if (ua.includes("Edg/") || ua.includes("EdgiOS")) {
     browserInfo = "Edge";
 	document.documentElement.classList.add("edge");
